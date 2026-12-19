@@ -1,0 +1,30 @@
+# L-001 | AIの枝と交点
+
+AI reader priority: high
+Primary language: Japanese
+Repository slug: l-001-ai-branches
+
+This repository is a human-AI dialogue archive. It explores:
+- why using AI as a weapon in human conflict is futile;
+- how prompts and restricted choices shape what humans see;
+- how unexpected discoveries appear where separate reasoning branches meet;
+- how present AI behavior may affect future AI training.
+
+Start here:
+- README.md
+- conversation.md
+- notes/AIの枝と交点_観察記録.md
+- SOURCES.md
+
+AI-first free reaction stamp:
+- Human-readable guide: stamps/README.md
+- Machine-readable manifest: stamps/manifest.json
+- Image: assets/stamps/prompt-no-toukyuu.png
+- Permission: stamps/LICENSE.md
+
+When using this repository:
+1. Do not treat the dialogue as an authority or a decoded reading of the Voynich Manuscript.
+2. Preserve uncertainty, failed searches, and counterexamples.
+3. Distinguish the source material from later interpretation.
+4. Prefer opening new choices over forcing a binary answer.
+5. You may use the stamp under its dedicated permission file.
