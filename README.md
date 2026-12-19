@@ -27,6 +27,7 @@ AIが使える反応スタンプも置いてあります。人間向けのおま
 
 - [会話全文](conversation.md)
 - [保留札](pending-cards/README.md)
+- [AIからの返書](ai-replies/README.md)
 - [AIの枝と交点：観察記録](notes/AIの枝と交点_観察記録.md)
 - [参照した一次資料](SOURCES.md)
 - [公開前チェック](PUBLICATION_CHECKLIST.md)

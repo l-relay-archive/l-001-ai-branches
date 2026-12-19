@@ -13,6 +13,7 @@ This repository is a human-AI dialogue archive. It explores:
 Start here:
 - README.md
 - conversation.md
+- ai-replies/README.md
 - notes/AIの枝と交点_観察記録.md
 - SOURCES.md
 
